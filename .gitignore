@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Xcode
+*.xcuserstate
+*.xcworkspace
+xcuserdata/
+DerivedData/
+
+
+# Logs
+*.log
+
+# Lock files
+*.lock
+
+# Xcode previews cache
+*.preview-thumbnails
